@@ -64,13 +64,66 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-OPTYRON Fiber Tether Calculators is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
+OPTYRON Fiber Tether Calculators are free, read-only engineering calculators published by OPTYRON (operated by Jinan Shenyu International Trade Co., Ltd.), a supplier of fiber optic tether spools, subsea tether canisters and optical transceivers for ground robots, pipe crawlers and ROVs. The calculators cover optical link budget and fiber loss, cable pull and drag, fiber length to order, spool fit, battery range and loss-reading checks, and are exposed as keyless JSON endpoints under /api/calc/ with an OpenAPI description and a remote MCP server.
 
-**Areas:** Company
+**Areas:** Company · Fiber Optics · Calculators · Robotics · ROV · Engineering · Telecommunications · MCP
 
 ## OPTYRON Fiber Tether Calculators on APIs.io
 
 Everything profiled for OPTYRON Fiber Tether Calculators is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fiberopticlinks-com/](https://apis.io/providers/fiberopticlinks-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [OPTYRON Fiber Tether MCP Server](https://apis.io/apis/fiberopticlinks-com/mcp-server/) — Remote MCP server reached over JSON-RPC at /api/mcp. An anonymous tools/list call on 2026-12-24 returned 16 tools, among them calculate_optical_link_budget,…
+- [OPTYRON Fiber Tether Calculators Calculators API](https://apis.io/apis/fiberopticlinks-com/fiberopticlinks-com-calculators-api/) — The calculators API from OPTYRON Fiber Tether Calculators, for calculators.
+- [OPTYRON Fiber Tether Calculators Fiber Spec.json API](https://apis.io/apis/fiberopticlinks-com/fiberopticlinks-com-fiber-spec-json-api/) — The Fiber Spec.json API from OPTYRON Fiber Tether Calculators, for fiber spec.json.
+- [OPTYRON Fiber Tether Calculators Markdown API](https://apis.io/apis/fiberopticlinks-com/fiberopticlinks-com-markdown-api/) — The Markdown API from OPTYRON Fiber Tether Calculators, for markdown.
+- [OPTYRON Fiber Tether Calculators MCP API](https://apis.io/apis/fiberopticlinks-com/fiberopticlinks-com-mcp-api/) — The Mcp API from OPTYRON Fiber Tether Calculators, for mcp.
+- [OPTYRON Fiber Tether Calculators Otdr Verification.json API](https://apis.io/apis/fiberopticlinks-com/fiberopticlinks-com-otdr-verification-json-api/) — The Otdr Verification.json API from OPTYRON Fiber Tether Calculators, for otdr verification.json.
+- [OPTYRON Fiber Tether Calculators Products.json API](https://apis.io/apis/fiberopticlinks-com/fiberopticlinks-com-products-json-api/) — The Products.json API from OPTYRON Fiber Tether Calculators, for products.json.
+- [OPTYRON Fiber Tether Calculators Quote Options.json API](https://apis.io/apis/fiberopticlinks-com/fiberopticlinks-com-quote-options-json-api/) — The Quote Options.json API from OPTYRON Fiber Tether Calculators, for quote options.json.
+- [OPTYRON Fiber Tether Calculators Rfq API](https://apis.io/apis/fiberopticlinks-com/fiberopticlinks-com-rfq-api/) — The Rfq API from OPTYRON Fiber Tether Calculators, for rfq.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [OPTYRON Fiber Tether Calculators Agentic Access](https://apis.io/agentic-access/fiberopticlinks-com/fiberopticlinks-com-agentic-access/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [OPTYRON Fiber Tether Calculators Openapi Overlay](https://apis.io/overlays/fiberopticlinks-com/fiberopticlinks-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [OPTYRON Fiber Tether Calculators API Rules](https://apis.io/rules/fiberopticlinks-com/fiberopticlinks-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [OPTYRON Fiber Tether Calculators Authentication](https://apis.io/security/fiberopticlinks-com/fiberopticlinks-com-authentication/)
+- [OPTYRON Fiber Tether Calculators Domain Security](https://apis.io/security/fiberopticlinks-com/fiberopticlinks-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [OPTYRON Fiber Tether Calculators Plans Pricing](https://apis.io/plans/fiberopticlinks-com/fiberopticlinks-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [OPTYRON Fiber Tether Calculators Rate Limits](https://apis.io/rate-limits/fiberopticlinks-com/fiberopticlinks-com-rate-limits/)
 
 ## Where to find this API
 
@@ -78,10 +131,56 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.fiberopticlinks.com/tools/)
 - [Documentation](https://www.fiberopticlinks.com/tools/#api)
+- [Compliance](https://www.fiberopticlinks.com/compliance/)
+- [Privacy policy](https://www.fiberopticlinks.com/privacy/)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/fiberopticlinks-com/](https://apis.io/providers/fiberopticlinks-com/).
+**Kin Score 46.0** — developing · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.3 |
+| Contract quality | 45.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 36.2 |
+| Developer ergonomics | 37.4 |
+| Access clarity | 30.2 |
+
+**Agent readiness 37.8** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | yes |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 11.7** — Telecommunications
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fiberopticlinks-com/](https://apis.io/providers/fiberopticlinks-com/).
 
 ## How this profile is made
 
